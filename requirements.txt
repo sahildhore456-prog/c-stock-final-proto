@@ -1,4 +1,7 @@
 streamlit
-yfinance
 pandas
+yfinance
 plotly
+numpy
+requests
+scikit-learn
